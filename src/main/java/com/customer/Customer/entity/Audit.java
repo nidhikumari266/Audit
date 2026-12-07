@@ -6,6 +6,7 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 
 import java.sql.Timestamp;
+import java.time.LocalDateTime;
 
 @Data
 @Entity
@@ -19,13 +20,13 @@ public class Audit {
     private Long Id;
 
     @Column(name="createdAt")
-    private Timestamp createdAt;
+    private LocalDateTime createdAt;
 
     @Column(name="Developer_name")
     private String devName;
 
     @Column(name ="Time_taken")
-    private Timestamp timeTaking;
+    private String timeTaking;
 
     @Column(name ="Response_status")
     private String response;
